@@ -286,3 +286,28 @@ confidence score|/ˈkɑːnfɪdəns ˌskɔːr/|名|信頼度スコア|Flag any pa
 feature engineering|/ˈfiːtʃər ˌendʒɪˈnɪrɪŋ/|名|特徴量エンジニアリング|Good feature engineering beat a bigger model on our data.|うちのデータでは良い特徴量設計が大きなモデルに勝った。|apply feature engineering;feature engineering step|ai
 check in|/ˌtʃek ˈɪn/|動|様子を確認する・声をかける|I check in with each new member every Friday.|毎週金曜に新メンバー一人ひとりに声をかける。|check in with someone;a quick check-in|co
 self-awareness|/ˌself əˈwernəs/|名|自己認識・自覚|Good 1on1s help members build self-awareness.|良い1on1はメンバーの自己認識を育てる。|build self-awareness;lack self-awareness|co
+fluctuate|/ˈflʌktʃueɪt/|動|変動する|Steel prices fluctuate, so we lock in quotes early.|鋼材価格は変動するので、早めに見積もりを確定する。|prices fluctuate;fluctuate widely|tc
+incur|/ɪnˈkɜːr/|動|(費用・損失を)負う・招く|Outsourcing the fixture would incur extra shipping costs.|治具を外注すると追加の輸送費がかかる。|incur costs;incur a loss|tc
+pending|/ˈpendɪŋ/|形|保留中の・未決の|The cobot purchase is still pending executive approval.|協働ロボットの購入はまだ役員承認待ちだ。|pending approval;pending issues|tc
+surplus|/ˈsɜːrplʌs/|名|余剰・黒字|We moved surplus parts to the second warehouse.|余剰部品を第二倉庫に移した。|budget surplus;surplus inventory|tc
+notify|/ˈnoʊtɪfaɪ/|動|通知する・知らせる|Please notify maintenance before restarting the line.|ラインを再稼働する前に保全に知らせてください。|notify someone of;notify in advance|tc
+reluctant|/rɪˈlʌktənt/|形|気が進まない・渋る|Some operators were reluctant to work next to robots.|ロボットの隣で働くことに気が進まない作業者もいた。|reluctant to change;reluctant at first|tc
+attain|/əˈteɪn/|動|達成する・到達する|We attained our cycle time target in three months.|3か月でサイクルタイム目標を達成した。|attain a goal;attain results|tc
+logistics|/ləˈdʒɪstɪks/|名|物流・段取り|Logistics will handle the robot delivery next Tuesday.|来週火曜のロボット搬入は物流部門が担当する。|logistics team;logistics costs|tc
+workforce|/ˈwɜːrkfɔːrs/|名|従業員・労働力|Automation lets our workforce focus on higher-value tasks.|自動化で従業員はより価値の高い仕事に集中できる。|skilled workforce;workforce planning|mg
+incentive|/ɪnˈsentɪv/|名|動機づけ・報奨|We need an incentive for teams to share improvement ideas.|チームが改善案を共有する動機づけが必要だ。|provide an incentive;financial incentive|mg
+contingency|/kənˈtɪndʒənsi/|名|不測の事態・緊急時対応|Our contingency plan covers a robot breakdown during peak season.|繁忙期のロボット故障に備えた緊急時計画がある。|contingency plan;contingency budget|mg
+oversight|/ˈoʊvərsaɪt/|名|監督・見落とし|The pilot runs under direct oversight of the plant manager.|試行は工場長の直接監督下で行う。|regulatory oversight;an oversight on my part|mg
+headway|/ˈhedweɪ/|名|前進・進捗|We made real headway on in-house robot programming this quarter.|今期はロボットの内製プログラミングで大きく前進した。|make headway;make little headway|mg
+silo|/ˈsaɪloʊ/|名|(部門・データの)縦割り・孤立|Production data sits in silos across three departments.|生産データが3部門に分断されて眠っている。|data silo;break down silos|dx
+work instruction|/wɜːrk ɪnˈstrʌkʃən/|名|作業手順書|We turned paper work instructions into tablet videos.|紙の作業手順書をタブレット動画に変えた。|digital work instruction;update the work instruction|dx
+error-proofing|/ˈerər ˌpruːfɪŋ/|名|ポカヨケ・誤り防止|Error-proofing sensors stopped wrong parts from reaching assembly.|ポカヨケセンサーで誤部品が組立に流れなくなった。|error-proofing device;add error-proofing|dx
+batch|/bætʃ/|名|ロット・一括処理分|Each batch is traced from material to shipment.|各ロットを材料から出荷まで追跡している。|batch size;small batch|dx
+servo|/ˈsɜːrvoʊ/|名|サーボ(モーター)|The servo overheated after running ten hours straight.|10時間連続運転でサーボが過熱した。|servo motor;servo alarm|rb
+workcell|/ˈwɜːrksel/|名|ロボットセル・作業セル|We designed the welding workcell entirely in-house.|溶接ロボットセルを完全に内製で設計した。|robot workcell;workcell layout|rb
+pick and place|/ˌpɪk ən ˈpleɪs/|名|ピック&プレース(取って置く作業)|The cobot handles pick and place for small resin parts.|協働ロボットが小さな樹脂部品のピック&プレースを担う。|pick and place task;pick and place robot|rb
+prompt|/prɑːmpt/|名|(生成AIへの)指示文|A clear prompt gives far better maintenance summaries.|明確な指示文だと保全記録の要約がずっと良くなる。|write a prompt;prompt design|ai
+embedding|/ɪmˈbedɪŋ/|名|埋め込み(ベクトル表現)|We used embeddings to search past defect reports.|埋め込みを使って過去の不良報告を検索した。|text embedding;embedding model|ai
+guardrail|/ˈɡɑːrdreɪl/|名|ガードレール・安全策|We added guardrails so the AI never changes robot settings.|AIがロボット設定を変えないよう安全策を設けた。|set guardrails;safety guardrails|ai
+active listening|/ˌæktɪv ˈlɪsənɪŋ/|名|傾聴|Active listening helped me hear his real concern in our 1on1.|傾聴したことで1on1で彼の本当の不安が聞けた。|practice active listening;active listening skills|co
+curiosity|/ˌkjʊriˈɑːsəti/|名|好奇心|Ask with curiosity, not judgment, when a trial fails.|試行が失敗したときは、責めずに好奇心で問いかけよう。|genuine curiosity;spark curiosity|co

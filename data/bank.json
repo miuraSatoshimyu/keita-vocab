@@ -4012,6 +4012,356 @@
     "lack self-awareness"
    ],
    "tag": "co"
+  },
+  {
+   "id": "fluctuate",
+   "w": "fluctuate",
+   "ipa": "/ˈflʌktʃueɪt/",
+   "pos": "動",
+   "ja": "変動する",
+   "ex": "Steel prices fluctuate, so we lock in quotes early.",
+   "exja": "鋼材価格は変動するので、早めに見積もりを確定する。",
+   "col": [
+    "prices fluctuate",
+    "fluctuate widely"
+   ],
+   "tag": "tc"
+  },
+  {
+   "id": "incur",
+   "w": "incur",
+   "ipa": "/ɪnˈkɜːr/",
+   "pos": "動",
+   "ja": "(費用・損失を)負う・招く",
+   "ex": "Outsourcing the fixture would incur extra shipping costs.",
+   "exja": "治具を外注すると追加の輸送費がかかる。",
+   "col": [
+    "incur costs",
+    "incur a loss"
+   ],
+   "tag": "tc"
+  },
+  {
+   "id": "pending",
+   "w": "pending",
+   "ipa": "/ˈpendɪŋ/",
+   "pos": "形",
+   "ja": "保留中の・未決の",
+   "ex": "The cobot purchase is still pending executive approval.",
+   "exja": "協働ロボットの購入はまだ役員承認待ちだ。",
+   "col": [
+    "pending approval",
+    "pending issues"
+   ],
+   "tag": "tc"
+  },
+  {
+   "id": "surplus",
+   "w": "surplus",
+   "ipa": "/ˈsɜːrplʌs/",
+   "pos": "名",
+   "ja": "余剰・黒字",
+   "ex": "We moved surplus parts to the second warehouse.",
+   "exja": "余剰部品を第二倉庫に移した。",
+   "col": [
+    "budget surplus",
+    "surplus inventory"
+   ],
+   "tag": "tc"
+  },
+  {
+   "id": "notify",
+   "w": "notify",
+   "ipa": "/ˈnoʊtɪfaɪ/",
+   "pos": "動",
+   "ja": "通知する・知らせる",
+   "ex": "Please notify maintenance before restarting the line.",
+   "exja": "ラインを再稼働する前に保全に知らせてください。",
+   "col": [
+    "notify someone of",
+    "notify in advance"
+   ],
+   "tag": "tc"
+  },
+  {
+   "id": "reluctant",
+   "w": "reluctant",
+   "ipa": "/rɪˈlʌktənt/",
+   "pos": "形",
+   "ja": "気が進まない・渋る",
+   "ex": "Some operators were reluctant to work next to robots.",
+   "exja": "ロボットの隣で働くことに気が進まない作業者もいた。",
+   "col": [
+    "reluctant to change",
+    "reluctant at first"
+   ],
+   "tag": "tc"
+  },
+  {
+   "id": "attain",
+   "w": "attain",
+   "ipa": "/əˈteɪn/",
+   "pos": "動",
+   "ja": "達成する・到達する",
+   "ex": "We attained our cycle time target in three months.",
+   "exja": "3か月でサイクルタイム目標を達成した。",
+   "col": [
+    "attain a goal",
+    "attain results"
+   ],
+   "tag": "tc"
+  },
+  {
+   "id": "logistics",
+   "w": "logistics",
+   "ipa": "/ləˈdʒɪstɪks/",
+   "pos": "名",
+   "ja": "物流・段取り",
+   "ex": "Logistics will handle the robot delivery next Tuesday.",
+   "exja": "来週火曜のロボット搬入は物流部門が担当する。",
+   "col": [
+    "logistics team",
+    "logistics costs"
+   ],
+   "tag": "tc"
+  },
+  {
+   "id": "workforce",
+   "w": "workforce",
+   "ipa": "/ˈwɜːrkfɔːrs/",
+   "pos": "名",
+   "ja": "従業員・労働力",
+   "ex": "Automation lets our workforce focus on higher-value tasks.",
+   "exja": "自動化で従業員はより価値の高い仕事に集中できる。",
+   "col": [
+    "skilled workforce",
+    "workforce planning"
+   ],
+   "tag": "mg"
+  },
+  {
+   "id": "incentive",
+   "w": "incentive",
+   "ipa": "/ɪnˈsentɪv/",
+   "pos": "名",
+   "ja": "動機づけ・報奨",
+   "ex": "We need an incentive for teams to share improvement ideas.",
+   "exja": "チームが改善案を共有する動機づけが必要だ。",
+   "col": [
+    "provide an incentive",
+    "financial incentive"
+   ],
+   "tag": "mg"
+  },
+  {
+   "id": "contingency",
+   "w": "contingency",
+   "ipa": "/kənˈtɪndʒənsi/",
+   "pos": "名",
+   "ja": "不測の事態・緊急時対応",
+   "ex": "Our contingency plan covers a robot breakdown during peak season.",
+   "exja": "繁忙期のロボット故障に備えた緊急時計画がある。",
+   "col": [
+    "contingency plan",
+    "contingency budget"
+   ],
+   "tag": "mg"
+  },
+  {
+   "id": "oversight",
+   "w": "oversight",
+   "ipa": "/ˈoʊvərsaɪt/",
+   "pos": "名",
+   "ja": "監督・見落とし",
+   "ex": "The pilot runs under direct oversight of the plant manager.",
+   "exja": "試行は工場長の直接監督下で行う。",
+   "col": [
+    "regulatory oversight",
+    "an oversight on my part"
+   ],
+   "tag": "mg"
+  },
+  {
+   "id": "headway",
+   "w": "headway",
+   "ipa": "/ˈhedweɪ/",
+   "pos": "名",
+   "ja": "前進・進捗",
+   "ex": "We made real headway on in-house robot programming this quarter.",
+   "exja": "今期はロボットの内製プログラミングで大きく前進した。",
+   "col": [
+    "make headway",
+    "make little headway"
+   ],
+   "tag": "mg"
+  },
+  {
+   "id": "silo",
+   "w": "silo",
+   "ipa": "/ˈsaɪloʊ/",
+   "pos": "名",
+   "ja": "(部門・データの)縦割り・孤立",
+   "ex": "Production data sits in silos across three departments.",
+   "exja": "生産データが3部門に分断されて眠っている。",
+   "col": [
+    "data silo",
+    "break down silos"
+   ],
+   "tag": "dx"
+  },
+  {
+   "id": "work-instruction",
+   "w": "work instruction",
+   "ipa": "/wɜːrk ɪnˈstrʌkʃən/",
+   "pos": "名",
+   "ja": "作業手順書",
+   "ex": "We turned paper work instructions into tablet videos.",
+   "exja": "紙の作業手順書をタブレット動画に変えた。",
+   "col": [
+    "digital work instruction",
+    "update the work instruction"
+   ],
+   "tag": "dx"
+  },
+  {
+   "id": "error-proofing",
+   "w": "error-proofing",
+   "ipa": "/ˈerər ˌpruːfɪŋ/",
+   "pos": "名",
+   "ja": "ポカヨケ・誤り防止",
+   "ex": "Error-proofing sensors stopped wrong parts from reaching assembly.",
+   "exja": "ポカヨケセンサーで誤部品が組立に流れなくなった。",
+   "col": [
+    "error-proofing device",
+    "add error-proofing"
+   ],
+   "tag": "dx"
+  },
+  {
+   "id": "batch",
+   "w": "batch",
+   "ipa": "/bætʃ/",
+   "pos": "名",
+   "ja": "ロット・一括処理分",
+   "ex": "Each batch is traced from material to shipment.",
+   "exja": "各ロットを材料から出荷まで追跡している。",
+   "col": [
+    "batch size",
+    "small batch"
+   ],
+   "tag": "dx"
+  },
+  {
+   "id": "servo",
+   "w": "servo",
+   "ipa": "/ˈsɜːrvoʊ/",
+   "pos": "名",
+   "ja": "サーボ(モーター)",
+   "ex": "The servo overheated after running ten hours straight.",
+   "exja": "10時間連続運転でサーボが過熱した。",
+   "col": [
+    "servo motor",
+    "servo alarm"
+   ],
+   "tag": "rb"
+  },
+  {
+   "id": "workcell",
+   "w": "workcell",
+   "ipa": "/ˈwɜːrksel/",
+   "pos": "名",
+   "ja": "ロボットセル・作業セル",
+   "ex": "We designed the welding workcell entirely in-house.",
+   "exja": "溶接ロボットセルを完全に内製で設計した。",
+   "col": [
+    "robot workcell",
+    "workcell layout"
+   ],
+   "tag": "rb"
+  },
+  {
+   "id": "pick-and-place",
+   "w": "pick and place",
+   "ipa": "/ˌpɪk ən ˈpleɪs/",
+   "pos": "名",
+   "ja": "ピック&プレース(取って置く作業)",
+   "ex": "The cobot handles pick and place for small resin parts.",
+   "exja": "協働ロボットが小さな樹脂部品のピック&プレースを担う。",
+   "col": [
+    "pick and place task",
+    "pick and place robot"
+   ],
+   "tag": "rb"
+  },
+  {
+   "id": "prompt",
+   "w": "prompt",
+   "ipa": "/prɑːmpt/",
+   "pos": "名",
+   "ja": "(生成AIへの)指示文",
+   "ex": "A clear prompt gives far better maintenance summaries.",
+   "exja": "明確な指示文だと保全記録の要約がずっと良くなる。",
+   "col": [
+    "write a prompt",
+    "prompt design"
+   ],
+   "tag": "ai"
+  },
+  {
+   "id": "embedding",
+   "w": "embedding",
+   "ipa": "/ɪmˈbedɪŋ/",
+   "pos": "名",
+   "ja": "埋め込み(ベクトル表現)",
+   "ex": "We used embeddings to search past defect reports.",
+   "exja": "埋め込みを使って過去の不良報告を検索した。",
+   "col": [
+    "text embedding",
+    "embedding model"
+   ],
+   "tag": "ai"
+  },
+  {
+   "id": "guardrail",
+   "w": "guardrail",
+   "ipa": "/ˈɡɑːrdreɪl/",
+   "pos": "名",
+   "ja": "ガードレール・安全策",
+   "ex": "We added guardrails so the AI never changes robot settings.",
+   "exja": "AIがロボット設定を変えないよう安全策を設けた。",
+   "col": [
+    "set guardrails",
+    "safety guardrails"
+   ],
+   "tag": "ai"
+  },
+  {
+   "id": "active-listening",
+   "w": "active listening",
+   "ipa": "/ˌæktɪv ˈlɪsənɪŋ/",
+   "pos": "名",
+   "ja": "傾聴",
+   "ex": "Active listening helped me hear his real concern in our 1on1.",
+   "exja": "傾聴したことで1on1で彼の本当の不安が聞けた。",
+   "col": [
+    "practice active listening",
+    "active listening skills"
+   ],
+   "tag": "co"
+  },
+  {
+   "id": "curiosity",
+   "w": "curiosity",
+   "ipa": "/ˌkjʊriˈɑːsəti/",
+   "pos": "名",
+   "ja": "好奇心",
+   "ex": "Ask with curiosity, not judgment, when a trial fails.",
+   "exja": "試行が失敗したときは、責めずに好奇心で問いかけよう。",
+   "col": [
+    "genuine curiosity",
+    "spark curiosity"
+   ],
+   "tag": "co"
   }
  ]
 }
