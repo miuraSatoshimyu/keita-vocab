@@ -4362,6 +4362,356 @@
     "spark curiosity"
    ],
    "tag": "co"
+  },
+  {
+   "id": "adjourn",
+   "w": "adjourn",
+   "ipa": "/əˈdʒɝːn/",
+   "pos": "動",
+   "ja": "(会議を)閉会する・休会する",
+   "ex": "Let's adjourn and check the cobot cell after lunch.",
+   "exja": "いったん閉会して、昼食後に協働ロボットのセルを確認しよう。",
+   "col": [
+    "adjourn the meeting",
+    "adjourn until Monday"
+   ],
+   "tag": "tc"
+  },
+  {
+   "id": "designate",
+   "w": "designate",
+   "ipa": "/ˈdezɪɡneɪt/",
+   "pos": "動",
+   "ja": "指名する・指定する",
+   "ex": "We designated a safety lead for each robot cell.",
+   "exja": "各ロボットセルに安全責任者を指名した。",
+   "col": [
+    "designate a leader",
+    "designated area"
+   ],
+   "tag": "tc"
+  },
+  {
+   "id": "allowance",
+   "w": "allowance",
+   "ipa": "/əˈlaʊəns/",
+   "pos": "名",
+   "ja": "手当・許容量",
+   "ex": "Leave a two-millimeter allowance for fixture error.",
+   "exja": "治具の誤差に2ミリの余裕を持たせよう。",
+   "col": [
+    "travel allowance",
+    "make allowance for"
+   ],
+   "tag": "tc"
+  },
+  {
+   "id": "supervise",
+   "w": "supervise",
+   "ipa": "/ˈsuːpərvaɪz/",
+   "pos": "動",
+   "ja": "監督する・管理する",
+   "ex": "Senior operators supervise the new hires during the trial run.",
+   "exja": "試運転中はベテラン作業者が新人を監督する。",
+   "col": [
+    "supervise staff",
+    "closely supervise"
+   ],
+   "tag": "tc"
+  },
+  {
+   "id": "obtain",
+   "w": "obtain",
+   "ipa": "/əbˈteɪn/",
+   "pos": "動",
+   "ja": "得る・取得する",
+   "ex": "We must obtain approval before ordering the second robot.",
+   "exja": "2台目のロボットを発注する前に承認を得る必要がある。",
+   "col": [
+    "obtain approval",
+    "obtain permission"
+   ],
+   "tag": "tc"
+  },
+  {
+   "id": "fiscal",
+   "w": "fiscal",
+   "ipa": "/ˈfɪskl/",
+   "pos": "形",
+   "ja": "会計の・財政の",
+   "ex": "The in-house robotics budget closes at fiscal year-end.",
+   "exja": "内製ロボティクス予算は会計年度末で締まる。",
+   "col": [
+    "fiscal year",
+    "fiscal policy"
+   ],
+   "tag": "tc"
+  },
+  {
+   "id": "personnel",
+   "w": "personnel",
+   "ipa": "/ˌpɝːsəˈnel/",
+   "pos": "名",
+   "ja": "人員・職員",
+   "ex": "Only trained personnel may enter the robot area.",
+   "exja": "訓練を受けた人員だけがロボットエリアに入れる。",
+   "col": [
+    "authorized personnel",
+    "personnel changes"
+   ],
+   "tag": "tc"
+  },
+  {
+   "id": "accordingly",
+   "w": "accordingly",
+   "ipa": "/əˈkɔːrdɪŋli/",
+   "pos": "副",
+   "ja": "それに応じて・したがって",
+   "ex": "Demand rose, so we adjusted the takt time accordingly.",
+   "exja": "需要が増えたので、それに応じてタクトタイムを調整した。",
+   "col": [
+    "act accordingly",
+    "adjust accordingly"
+   ],
+   "tag": "tc"
+  },
+  {
+   "id": "turnover",
+   "w": "turnover",
+   "ipa": "/ˈtɝːnoʊvər/",
+   "pos": "名",
+   "ja": "離職率・売上高",
+   "ex": "Automating heavy lifting helped reduce turnover on the line.",
+   "exja": "重量物運搬の自動化でラインの離職が減った。",
+   "col": [
+    "staff turnover",
+    "high turnover"
+   ],
+   "tag": "mg"
+  },
+  {
+   "id": "visibility",
+   "w": "visibility",
+   "ipa": "/ˌvɪzəˈbɪləti/",
+   "pos": "名",
+   "ja": "可視性・見える化",
+   "ex": "The COO wants more visibility into robot uptime.",
+   "exja": "COOはロボット稼働率をもっと見える化したい。",
+   "col": [
+    "gain visibility",
+    "improve visibility"
+   ],
+   "tag": "mg"
+  },
+  {
+   "id": "groundwork",
+   "w": "groundwork",
+   "ipa": "/ˈɡraʊndwɝːk/",
+   "pos": "名",
+   "ja": "下準備・根回し",
+   "ex": "I laid the groundwork with plant managers before the board meeting.",
+   "exja": "役員会の前に工場長たちへ根回しをした。",
+   "col": [
+    "lay the groundwork",
+    "do the groundwork"
+   ],
+   "tag": "mg"
+  },
+  {
+   "id": "stretch-goal",
+   "w": "stretch goal",
+   "ipa": "/stretʃ ɡoʊl/",
+   "pos": "名",
+   "ja": "ストレッチ目標・挑戦目標",
+   "ex": "Our stretch goal is two automated cells this year.",
+   "exja": "今年のストレッチ目標は自動化セル2つだ。",
+   "col": [
+    "set a stretch goal",
+    "hit a stretch goal"
+   ],
+   "tag": "mg"
+  },
+  {
+   "id": "headwind",
+   "w": "headwind",
+   "ipa": "/ˈhedwɪnd/",
+   "pos": "名",
+   "ja": "逆風・向かい風(不利な要因)",
+   "ex": "Rising labor costs are a headwind, but automation helps.",
+   "exja": "人件費上昇は逆風だが、自動化が助けになる。",
+   "col": [
+    "face headwinds",
+    "economic headwinds"
+   ],
+   "tag": "mg"
+  },
+  {
+   "id": "utilization",
+   "w": "utilization",
+   "ipa": "/ˌjuːtələˈzeɪʃn/",
+   "pos": "名",
+   "ja": "稼働率・利用率",
+   "ex": "Robot utilization is only sixty percent on the night shift.",
+   "exja": "夜勤ではロボット稼働率が60%しかない。",
+   "col": [
+    "capacity utilization",
+    "low utilization"
+   ],
+   "tag": "dx"
+  },
+  {
+   "id": "value-stream",
+   "w": "value stream",
+   "ipa": "/ˈvæljuː striːm/",
+   "pos": "名",
+   "ja": "バリューストリーム・価値の流れ",
+   "ex": "Let's map the value stream before choosing what to automate.",
+   "exja": "何を自動化するか決める前に価値の流れを描こう。",
+   "col": [
+    "value stream mapping",
+    "map the value stream"
+   ],
+   "tag": "dx"
+  },
+  {
+   "id": "handover",
+   "w": "handover",
+   "ipa": "/ˈhændoʊvər/",
+   "pos": "名",
+   "ja": "引き継ぎ",
+   "ex": "A clear handover sheet prevents mistakes between shifts.",
+   "exja": "明確な引き継ぎ表がシフト間のミスを防ぐ。",
+   "col": [
+    "shift handover",
+    "smooth handover"
+   ],
+   "tag": "dx"
+  },
+  {
+   "id": "scale-up",
+   "w": "scale-up",
+   "ipa": "/ˈskeɪl ʌp/",
+   "pos": "名",
+   "ja": "規模拡大・量産展開",
+   "ex": "The pilot worked, so we're planning a scale-up to three plants.",
+   "exja": "試行がうまくいったので3工場への展開を計画中だ。",
+   "col": [
+    "plan a scale-up",
+    "rapid scale-up"
+   ],
+   "tag": "dx"
+  },
+  {
+   "id": "jog",
+   "w": "jog",
+   "ipa": "/dʒɑːɡ/",
+   "pos": "動",
+   "ja": "(ロボットを)寸動させる・ジョグ操作する",
+   "ex": "Jog the arm slowly toward the fixture.",
+   "exja": "アームを治具に向けてゆっくり寸動させて。",
+   "col": [
+    "jog the robot",
+    "jog mode"
+   ],
+   "tag": "rb"
+  },
+  {
+   "id": "suction-cup",
+   "w": "suction cup",
+   "ipa": "/ˈsʌkʃn kʌp/",
+   "pos": "名",
+   "ja": "吸着パッド・吸盤",
+   "ex": "Thin parts slip, so we switched to larger suction cups.",
+   "exja": "薄い部品が滑るので大きい吸着パッドに替えた。",
+   "col": [
+    "vacuum suction cup",
+    "replace a suction cup"
+   ],
+   "tag": "rb"
+  },
+  {
+   "id": "emergency-stop",
+   "w": "emergency stop",
+   "ipa": "/ɪˈmɝːdʒənsi stɑːp/",
+   "pos": "名",
+   "ja": "非常停止",
+   "ex": "Test the emergency stop before every shift.",
+   "exja": "毎シフト前に非常停止をテストしよう。",
+   "col": [
+    "press the emergency stop",
+    "emergency stop button"
+   ],
+   "tag": "rb"
+  },
+  {
+   "id": "baseline",
+   "w": "baseline",
+   "ipa": "/ˈbeɪslaɪn/",
+   "pos": "名",
+   "ja": "基準値・ベースライン",
+   "ex": "First, measure the manual baseline, then compare the AI model.",
+   "exja": "まず手作業の基準値を測り、AIモデルと比べよう。",
+   "col": [
+    "establish a baseline",
+    "baseline data"
+   ],
+   "tag": "ai"
+  },
+  {
+   "id": "segmentation",
+   "w": "segmentation",
+   "ipa": "/ˌseɡmenˈteɪʃn/",
+   "pos": "名",
+   "ja": "領域分割・セグメンテーション",
+   "ex": "Image segmentation finds the exact edge of each scratch.",
+   "exja": "画像セグメンテーションが各傷の正確な輪郭を見つける。",
+   "col": [
+    "image segmentation",
+    "customer segmentation"
+   ],
+   "tag": "ai"
+  },
+  {
+   "id": "retrieval",
+   "w": "retrieval",
+   "ipa": "/rɪˈtriːvl/",
+   "pos": "名",
+   "ja": "検索・取り出し",
+   "ex": "Retrieval from our manuals makes the chatbot's answers reliable.",
+   "exja": "マニュアルからの検索でチャットボットの回答が信頼できる。",
+   "col": [
+    "data retrieval",
+    "retrieval system"
+   ],
+   "tag": "ai"
+  },
+  {
+   "id": "psychological-safety",
+   "w": "psychological safety",
+   "ipa": "/ˌsaɪkəˈlɑːdʒɪkl ˈseɪfti/",
+   "pos": "名",
+   "ja": "心理的安全性",
+   "ex": "Psychological safety lets operators report near misses freely.",
+   "exja": "心理的安全性があれば作業者はヒヤリハットを気軽に報告できる。",
+   "col": [
+    "build psychological safety",
+    "team psychological safety"
+   ],
+   "tag": "co"
+  },
+  {
+   "id": "underlying",
+   "w": "underlying",
+   "ipa": "/ˌʌndərˈlaɪɪŋ/",
+   "pos": "形",
+   "ja": "根本的な・根底にある",
+   "ex": "In our 1on1, we explored the underlying reason for his hesitation.",
+   "exja": "1on1で彼のためらいの根底にある理由を探った。",
+   "col": [
+    "underlying cause",
+    "underlying need"
+   ],
+   "tag": "co"
   }
  ]
 }

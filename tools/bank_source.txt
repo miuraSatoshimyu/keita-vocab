@@ -311,3 +311,28 @@ embedding|/ɪmˈbedɪŋ/|名|埋め込み(ベクトル表現)|We used embeddings
 guardrail|/ˈɡɑːrdreɪl/|名|ガードレール・安全策|We added guardrails so the AI never changes robot settings.|AIがロボット設定を変えないよう安全策を設けた。|set guardrails;safety guardrails|ai
 active listening|/ˌæktɪv ˈlɪsənɪŋ/|名|傾聴|Active listening helped me hear his real concern in our 1on1.|傾聴したことで1on1で彼の本当の不安が聞けた。|practice active listening;active listening skills|co
 curiosity|/ˌkjʊriˈɑːsəti/|名|好奇心|Ask with curiosity, not judgment, when a trial fails.|試行が失敗したときは、責めずに好奇心で問いかけよう。|genuine curiosity;spark curiosity|co
+adjourn|/əˈdʒɝːn/|動|(会議を)閉会する・休会する|Let's adjourn and check the cobot cell after lunch.|いったん閉会して、昼食後に協働ロボットのセルを確認しよう。|adjourn the meeting;adjourn until Monday|tc
+designate|/ˈdezɪɡneɪt/|動|指名する・指定する|We designated a safety lead for each robot cell.|各ロボットセルに安全責任者を指名した。|designate a leader;designated area|tc
+allowance|/əˈlaʊəns/|名|手当・許容量|Leave a two-millimeter allowance for fixture error.|治具の誤差に2ミリの余裕を持たせよう。|travel allowance;make allowance for|tc
+supervise|/ˈsuːpərvaɪz/|動|監督する・管理する|Senior operators supervise the new hires during the trial run.|試運転中はベテラン作業者が新人を監督する。|supervise staff;closely supervise|tc
+obtain|/əbˈteɪn/|動|得る・取得する|We must obtain approval before ordering the second robot.|2台目のロボットを発注する前に承認を得る必要がある。|obtain approval;obtain permission|tc
+fiscal|/ˈfɪskl/|形|会計の・財政の|The in-house robotics budget closes at fiscal year-end.|内製ロボティクス予算は会計年度末で締まる。|fiscal year;fiscal policy|tc
+personnel|/ˌpɝːsəˈnel/|名|人員・職員|Only trained personnel may enter the robot area.|訓練を受けた人員だけがロボットエリアに入れる。|authorized personnel;personnel changes|tc
+accordingly|/əˈkɔːrdɪŋli/|副|それに応じて・したがって|Demand rose, so we adjusted the takt time accordingly.|需要が増えたので、それに応じてタクトタイムを調整した。|act accordingly;adjust accordingly|tc
+turnover|/ˈtɝːnoʊvər/|名|離職率・売上高|Automating heavy lifting helped reduce turnover on the line.|重量物運搬の自動化でラインの離職が減った。|staff turnover;high turnover|mg
+visibility|/ˌvɪzəˈbɪləti/|名|可視性・見える化|The COO wants more visibility into robot uptime.|COOはロボット稼働率をもっと見える化したい。|gain visibility;improve visibility|mg
+groundwork|/ˈɡraʊndwɝːk/|名|下準備・根回し|I laid the groundwork with plant managers before the board meeting.|役員会の前に工場長たちへ根回しをした。|lay the groundwork;do the groundwork|mg
+stretch goal|/stretʃ ɡoʊl/|名|ストレッチ目標・挑戦目標|Our stretch goal is two automated cells this year.|今年のストレッチ目標は自動化セル2つだ。|set a stretch goal;hit a stretch goal|mg
+headwind|/ˈhedwɪnd/|名|逆風・向かい風(不利な要因)|Rising labor costs are a headwind, but automation helps.|人件費上昇は逆風だが、自動化が助けになる。|face headwinds;economic headwinds|mg
+utilization|/ˌjuːtələˈzeɪʃn/|名|稼働率・利用率|Robot utilization is only sixty percent on the night shift.|夜勤ではロボット稼働率が60%しかない。|capacity utilization;low utilization|dx
+value stream|/ˈvæljuː striːm/|名|バリューストリーム・価値の流れ|Let's map the value stream before choosing what to automate.|何を自動化するか決める前に価値の流れを描こう。|value stream mapping;map the value stream|dx
+handover|/ˈhændoʊvər/|名|引き継ぎ|A clear handover sheet prevents mistakes between shifts.|明確な引き継ぎ表がシフト間のミスを防ぐ。|shift handover;smooth handover|dx
+scale-up|/ˈskeɪl ʌp/|名|規模拡大・量産展開|The pilot worked, so we're planning a scale-up to three plants.|試行がうまくいったので3工場への展開を計画中だ。|plan a scale-up;rapid scale-up|dx
+jog|/dʒɑːɡ/|動|(ロボットを)寸動させる・ジョグ操作する|Jog the arm slowly toward the fixture.|アームを治具に向けてゆっくり寸動させて。|jog the robot;jog mode|rb
+suction cup|/ˈsʌkʃn kʌp/|名|吸着パッド・吸盤|Thin parts slip, so we switched to larger suction cups.|薄い部品が滑るので大きい吸着パッドに替えた。|vacuum suction cup;replace a suction cup|rb
+emergency stop|/ɪˈmɝːdʒənsi stɑːp/|名|非常停止|Test the emergency stop before every shift.|毎シフト前に非常停止をテストしよう。|press the emergency stop;emergency stop button|rb
+baseline|/ˈbeɪslaɪn/|名|基準値・ベースライン|First, measure the manual baseline, then compare the AI model.|まず手作業の基準値を測り、AIモデルと比べよう。|establish a baseline;baseline data|ai
+segmentation|/ˌseɡmenˈteɪʃn/|名|領域分割・セグメンテーション|Image segmentation finds the exact edge of each scratch.|画像セグメンテーションが各傷の正確な輪郭を見つける。|image segmentation;customer segmentation|ai
+retrieval|/rɪˈtriːvl/|名|検索・取り出し|Retrieval from our manuals makes the chatbot's answers reliable.|マニュアルからの検索でチャットボットの回答が信頼できる。|data retrieval;retrieval system|ai
+psychological safety|/ˌsaɪkəˈlɑːdʒɪkl ˈseɪfti/|名|心理的安全性|Psychological safety lets operators report near misses freely.|心理的安全性があれば作業者はヒヤリハットを気軽に報告できる。|build psychological safety;team psychological safety|co
+underlying|/ˌʌndərˈlaɪɪŋ/|形|根本的な・根底にある|In our 1on1, we explored the underlying reason for his hesitation.|1on1で彼のためらいの根底にある理由を探った。|underlying cause;underlying need|co
