@@ -336,3 +336,28 @@ segmentation|/ˌseɡmenˈteɪʃn/|名|領域分割・セグメンテーション
 retrieval|/rɪˈtriːvl/|名|検索・取り出し|Retrieval from our manuals makes the chatbot's answers reliable.|マニュアルからの検索でチャットボットの回答が信頼できる。|data retrieval;retrieval system|ai
 psychological safety|/ˌsaɪkəˈlɑːdʒɪkl ˈseɪfti/|名|心理的安全性|Psychological safety lets operators report near misses freely.|心理的安全性があれば作業者はヒヤリハットを気軽に報告できる。|build psychological safety;team psychological safety|co
 underlying|/ˌʌndərˈlaɪɪŋ/|形|根本的な・根底にある|In our 1on1, we explored the underlying reason for his hesitation.|1on1で彼のためらいの根底にある理由を探った。|underlying cause;underlying need|co
+shortlist|/ˈʃɔːrtlɪst/|動|候補を絞り込む|We shortlisted three cobot vendors for the final demo.|最終デモに向けて協働ロボットのベンダーを3社に絞った。|shortlist candidates;make the shortlist|tc
+refurbish|/ˌriːˈfɜːrbɪʃ/|動|改修する・再整備する|We refurbished an old press instead of buying a new one.|新品を買う代わりに古いプレス機を改修した。|refurbish equipment;fully refurbished|tc
+backorder|/ˈbækˌɔːrdər/|名|入荷待ち・未納注文|The servo motors are on backorder until March.|サーボモーターは3月まで入荷待ちだ。|on backorder;backorder status|tc
+itemize|/ˈaɪtəmaɪz/|動|項目別に記載する|Please itemize the integration costs for the CFO.|CFO向けに導入費用を項目別にまとめてください。|itemize costs;an itemized list|tc
+commensurate|/kəˈmenʃərət/|形|見合った・釣り合った|The budget should be commensurate with the expected savings.|予算は見込まれる削減効果に見合うべきだ。|commensurate with experience;commensurate pay|tc
+convene|/kənˈviːn/|動|招集する・開催する|The plant manager convened a meeting after the line stop.|ライン停止後、工場長が会議を招集した。|convene a meeting;convene a panel|tc
+solicit|/səˈlɪsɪt/|動|(意見・提案を)求める|We solicited feedback from operators before changing the layout.|レイアウト変更前に作業者から意見を募った。|solicit feedback;solicit proposals|tc
+stipulate|/ˈstɪpjəleɪt/|動|(契約で)規定する|The contract stipulates a two-year warranty on the gripper.|契約ではグリッパーの2年保証が規定されている。|stipulate terms;as stipulated|tc
+decentralize|/ˌdiːˈsentrəlaɪz/|動|分権化する|We decentralized small automation decisions to each line leader.|小規模な自動化の判断を各ラインリーダーに任せた。|decentralize decisions;decentralized structure|mg
+steering committee|/ˈstɪrɪŋ kəˌmɪti/|名|運営委員会|The steering committee approved phase two of the in-house project.|運営委員会が内製化プロジェクトの第2段階を承認した。|steering committee meeting;report to the steering committee|mg
+span of control|/ˌspæn əv kənˈtroʊl/|名|管理範囲(部下の人数)|My span of control grew to twelve engineers this year.|今年、私の管理する技術者は12人に増えた。|wide span of control;narrow the span of control|mg
+cross-train|/ˌkrɔːs ˈtreɪn/|動|多能工化する|We cross-train technicians so anyone can restart the robot cell.|誰でもロボットセルを再起動できるよう技術者を多能工化する。|cross-train staff;cross-trained team|mg
+realign|/ˌriːəˈlaɪn/|動|再編する・方向を合わせ直す|After the budget cut, we realigned the team around two priorities.|予算削減後、チームを2つの優先事項に沿って再編した。|realign priorities;realign the team|mg
+kanban|/ˈkɑːnbɑːn/|名|かんばん(後工程引取りの指示票)|Digital kanban signals the AGV when parts run low.|部品が減るとデジタルかんばんがAGVに知らせる。|kanban system;digital kanban|dx
+andon|/ˈændɑːn/|名|アンドン(異常表示灯)|The robot triggers the andon light when a part is missing.|部品が欠品するとロボットがアンドンを点灯させる。|andon light;pull the andon|dx
+gemba walk|/ˈɡembə ˌwɔːk/|名|現場巡回|Our gemba walk showed operators waiting on the robot.|現場巡回で作業者がロボット待ちをしているのがわかった。|do a gemba walk;weekly gemba walk|dx
+condition monitoring|/kənˈdɪʃn ˌmɑːnɪtərɪŋ/|名|状態監視|Condition monitoring warned us before the spindle bearing failed.|状態監視のおかげで主軸ベアリングの故障前に警告が出た。|vibration condition monitoring;condition monitoring system|dx
+tool changer|/ˈtuːl ˌtʃeɪndʒər/|名|ツールチェンジャー|A tool changer lets one cobot handle both screwing and gripping.|ツールチェンジャーで1台の協働ロボットがねじ締めも把持もできる。|automatic tool changer;quick tool changer|rb
+deburring|/diːˈbɜːrɪŋ/|名|バリ取り|We automated deburring first because it strains workers' wrists.|作業者の手首に負担がかかるのでバリ取りを最初に自動化した。|robotic deburring;deburring tool|rb
+bin picking|/ˈbɪn ˌpɪkɪŋ/|名|バラ積みピッキング|Bin picking still fails on shiny parts.|光沢のある部品ではバラ積みピッキングがまだ失敗する。|random bin picking;bin picking system|rb
+edge case|/ˈedʒ ˌkeɪs/|名|まれな例外ケース|Most model errors come from edge cases like reflective scratches.|モデルの誤りの多くは反射する傷のような例外ケースから来る。|handle edge cases;rare edge case|ai
+latency|/ˈleɪtənsi/|名|遅延・応答時間|Inference latency must stay under 50 milliseconds on the line.|ライン上の推論遅延は50ミリ秒未満に抑える必要がある。|low latency;reduce latency|ai
+imbalanced|/ɪmˈbælənst/|形|偏った・不均衡な|Our defect data is imbalanced: only one percent are real defects.|不良データは偏っていて、本物の不良は1%しかない。|imbalanced data;highly imbalanced|ai
+intrinsic|/ɪnˈtrɪnzɪk/|形|内発的な・本質的な|In our 1on1, I asked what gives him intrinsic motivation.|1on1で、彼の内発的な動機は何かを尋ねた。|intrinsic motivation;intrinsic value|co
+encouragement|/ɪnˈkɜːrɪdʒmənt/|名|励まし|A little encouragement helped her present to the executives.|少しの励ましで彼女は経営層に発表できた。|words of encouragement;offer encouragement|co

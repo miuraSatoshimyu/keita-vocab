@@ -4712,6 +4712,356 @@
     "underlying need"
    ],
    "tag": "co"
+  },
+  {
+   "id": "shortlist",
+   "w": "shortlist",
+   "ipa": "/ˈʃɔːrtlɪst/",
+   "pos": "動",
+   "ja": "候補を絞り込む",
+   "ex": "We shortlisted three cobot vendors for the final demo.",
+   "exja": "最終デモに向けて協働ロボットのベンダーを3社に絞った。",
+   "col": [
+    "shortlist candidates",
+    "make the shortlist"
+   ],
+   "tag": "tc"
+  },
+  {
+   "id": "refurbish",
+   "w": "refurbish",
+   "ipa": "/ˌriːˈfɜːrbɪʃ/",
+   "pos": "動",
+   "ja": "改修する・再整備する",
+   "ex": "We refurbished an old press instead of buying a new one.",
+   "exja": "新品を買う代わりに古いプレス機を改修した。",
+   "col": [
+    "refurbish equipment",
+    "fully refurbished"
+   ],
+   "tag": "tc"
+  },
+  {
+   "id": "backorder",
+   "w": "backorder",
+   "ipa": "/ˈbækˌɔːrdər/",
+   "pos": "名",
+   "ja": "入荷待ち・未納注文",
+   "ex": "The servo motors are on backorder until March.",
+   "exja": "サーボモーターは3月まで入荷待ちだ。",
+   "col": [
+    "on backorder",
+    "backorder status"
+   ],
+   "tag": "tc"
+  },
+  {
+   "id": "itemize",
+   "w": "itemize",
+   "ipa": "/ˈaɪtəmaɪz/",
+   "pos": "動",
+   "ja": "項目別に記載する",
+   "ex": "Please itemize the integration costs for the CFO.",
+   "exja": "CFO向けに導入費用を項目別にまとめてください。",
+   "col": [
+    "itemize costs",
+    "an itemized list"
+   ],
+   "tag": "tc"
+  },
+  {
+   "id": "commensurate",
+   "w": "commensurate",
+   "ipa": "/kəˈmenʃərət/",
+   "pos": "形",
+   "ja": "見合った・釣り合った",
+   "ex": "The budget should be commensurate with the expected savings.",
+   "exja": "予算は見込まれる削減効果に見合うべきだ。",
+   "col": [
+    "commensurate with experience",
+    "commensurate pay"
+   ],
+   "tag": "tc"
+  },
+  {
+   "id": "convene",
+   "w": "convene",
+   "ipa": "/kənˈviːn/",
+   "pos": "動",
+   "ja": "招集する・開催する",
+   "ex": "The plant manager convened a meeting after the line stop.",
+   "exja": "ライン停止後、工場長が会議を招集した。",
+   "col": [
+    "convene a meeting",
+    "convene a panel"
+   ],
+   "tag": "tc"
+  },
+  {
+   "id": "solicit",
+   "w": "solicit",
+   "ipa": "/səˈlɪsɪt/",
+   "pos": "動",
+   "ja": "(意見・提案を)求める",
+   "ex": "We solicited feedback from operators before changing the layout.",
+   "exja": "レイアウト変更前に作業者から意見を募った。",
+   "col": [
+    "solicit feedback",
+    "solicit proposals"
+   ],
+   "tag": "tc"
+  },
+  {
+   "id": "stipulate",
+   "w": "stipulate",
+   "ipa": "/ˈstɪpjəleɪt/",
+   "pos": "動",
+   "ja": "(契約で)規定する",
+   "ex": "The contract stipulates a two-year warranty on the gripper.",
+   "exja": "契約ではグリッパーの2年保証が規定されている。",
+   "col": [
+    "stipulate terms",
+    "as stipulated"
+   ],
+   "tag": "tc"
+  },
+  {
+   "id": "decentralize",
+   "w": "decentralize",
+   "ipa": "/ˌdiːˈsentrəlaɪz/",
+   "pos": "動",
+   "ja": "分権化する",
+   "ex": "We decentralized small automation decisions to each line leader.",
+   "exja": "小規模な自動化の判断を各ラインリーダーに任せた。",
+   "col": [
+    "decentralize decisions",
+    "decentralized structure"
+   ],
+   "tag": "mg"
+  },
+  {
+   "id": "steering-committee",
+   "w": "steering committee",
+   "ipa": "/ˈstɪrɪŋ kəˌmɪti/",
+   "pos": "名",
+   "ja": "運営委員会",
+   "ex": "The steering committee approved phase two of the in-house project.",
+   "exja": "運営委員会が内製化プロジェクトの第2段階を承認した。",
+   "col": [
+    "steering committee meeting",
+    "report to the steering committee"
+   ],
+   "tag": "mg"
+  },
+  {
+   "id": "span-of-control",
+   "w": "span of control",
+   "ipa": "/ˌspæn əv kənˈtroʊl/",
+   "pos": "名",
+   "ja": "管理範囲(部下の人数)",
+   "ex": "My span of control grew to twelve engineers this year.",
+   "exja": "今年、私の管理する技術者は12人に増えた。",
+   "col": [
+    "wide span of control",
+    "narrow the span of control"
+   ],
+   "tag": "mg"
+  },
+  {
+   "id": "cross-train",
+   "w": "cross-train",
+   "ipa": "/ˌkrɔːs ˈtreɪn/",
+   "pos": "動",
+   "ja": "多能工化する",
+   "ex": "We cross-train technicians so anyone can restart the robot cell.",
+   "exja": "誰でもロボットセルを再起動できるよう技術者を多能工化する。",
+   "col": [
+    "cross-train staff",
+    "cross-trained team"
+   ],
+   "tag": "mg"
+  },
+  {
+   "id": "realign",
+   "w": "realign",
+   "ipa": "/ˌriːəˈlaɪn/",
+   "pos": "動",
+   "ja": "再編する・方向を合わせ直す",
+   "ex": "After the budget cut, we realigned the team around two priorities.",
+   "exja": "予算削減後、チームを2つの優先事項に沿って再編した。",
+   "col": [
+    "realign priorities",
+    "realign the team"
+   ],
+   "tag": "mg"
+  },
+  {
+   "id": "kanban",
+   "w": "kanban",
+   "ipa": "/ˈkɑːnbɑːn/",
+   "pos": "名",
+   "ja": "かんばん(後工程引取りの指示票)",
+   "ex": "Digital kanban signals the AGV when parts run low.",
+   "exja": "部品が減るとデジタルかんばんがAGVに知らせる。",
+   "col": [
+    "kanban system",
+    "digital kanban"
+   ],
+   "tag": "dx"
+  },
+  {
+   "id": "andon",
+   "w": "andon",
+   "ipa": "/ˈændɑːn/",
+   "pos": "名",
+   "ja": "アンドン(異常表示灯)",
+   "ex": "The robot triggers the andon light when a part is missing.",
+   "exja": "部品が欠品するとロボットがアンドンを点灯させる。",
+   "col": [
+    "andon light",
+    "pull the andon"
+   ],
+   "tag": "dx"
+  },
+  {
+   "id": "gemba-walk",
+   "w": "gemba walk",
+   "ipa": "/ˈɡembə ˌwɔːk/",
+   "pos": "名",
+   "ja": "現場巡回",
+   "ex": "Our gemba walk showed operators waiting on the robot.",
+   "exja": "現場巡回で作業者がロボット待ちをしているのがわかった。",
+   "col": [
+    "do a gemba walk",
+    "weekly gemba walk"
+   ],
+   "tag": "dx"
+  },
+  {
+   "id": "condition-monitoring",
+   "w": "condition monitoring",
+   "ipa": "/kənˈdɪʃn ˌmɑːnɪtərɪŋ/",
+   "pos": "名",
+   "ja": "状態監視",
+   "ex": "Condition monitoring warned us before the spindle bearing failed.",
+   "exja": "状態監視のおかげで主軸ベアリングの故障前に警告が出た。",
+   "col": [
+    "vibration condition monitoring",
+    "condition monitoring system"
+   ],
+   "tag": "dx"
+  },
+  {
+   "id": "tool-changer",
+   "w": "tool changer",
+   "ipa": "/ˈtuːl ˌtʃeɪndʒər/",
+   "pos": "名",
+   "ja": "ツールチェンジャー",
+   "ex": "A tool changer lets one cobot handle both screwing and gripping.",
+   "exja": "ツールチェンジャーで1台の協働ロボットがねじ締めも把持もできる。",
+   "col": [
+    "automatic tool changer",
+    "quick tool changer"
+   ],
+   "tag": "rb"
+  },
+  {
+   "id": "deburring",
+   "w": "deburring",
+   "ipa": "/diːˈbɜːrɪŋ/",
+   "pos": "名",
+   "ja": "バリ取り",
+   "ex": "We automated deburring first because it strains workers' wrists.",
+   "exja": "作業者の手首に負担がかかるのでバリ取りを最初に自動化した。",
+   "col": [
+    "robotic deburring",
+    "deburring tool"
+   ],
+   "tag": "rb"
+  },
+  {
+   "id": "bin-picking",
+   "w": "bin picking",
+   "ipa": "/ˈbɪn ˌpɪkɪŋ/",
+   "pos": "名",
+   "ja": "バラ積みピッキング",
+   "ex": "Bin picking still fails on shiny parts.",
+   "exja": "光沢のある部品ではバラ積みピッキングがまだ失敗する。",
+   "col": [
+    "random bin picking",
+    "bin picking system"
+   ],
+   "tag": "rb"
+  },
+  {
+   "id": "edge-case",
+   "w": "edge case",
+   "ipa": "/ˈedʒ ˌkeɪs/",
+   "pos": "名",
+   "ja": "まれな例外ケース",
+   "ex": "Most model errors come from edge cases like reflective scratches.",
+   "exja": "モデルの誤りの多くは反射する傷のような例外ケースから来る。",
+   "col": [
+    "handle edge cases",
+    "rare edge case"
+   ],
+   "tag": "ai"
+  },
+  {
+   "id": "latency",
+   "w": "latency",
+   "ipa": "/ˈleɪtənsi/",
+   "pos": "名",
+   "ja": "遅延・応答時間",
+   "ex": "Inference latency must stay under 50 milliseconds on the line.",
+   "exja": "ライン上の推論遅延は50ミリ秒未満に抑える必要がある。",
+   "col": [
+    "low latency",
+    "reduce latency"
+   ],
+   "tag": "ai"
+  },
+  {
+   "id": "imbalanced",
+   "w": "imbalanced",
+   "ipa": "/ɪmˈbælənst/",
+   "pos": "形",
+   "ja": "偏った・不均衡な",
+   "ex": "Our defect data is imbalanced: only one percent are real defects.",
+   "exja": "不良データは偏っていて、本物の不良は1%しかない。",
+   "col": [
+    "imbalanced data",
+    "highly imbalanced"
+   ],
+   "tag": "ai"
+  },
+  {
+   "id": "intrinsic",
+   "w": "intrinsic",
+   "ipa": "/ɪnˈtrɪnzɪk/",
+   "pos": "形",
+   "ja": "内発的な・本質的な",
+   "ex": "In our 1on1, I asked what gives him intrinsic motivation.",
+   "exja": "1on1で、彼の内発的な動機は何かを尋ねた。",
+   "col": [
+    "intrinsic motivation",
+    "intrinsic value"
+   ],
+   "tag": "co"
+  },
+  {
+   "id": "encouragement",
+   "w": "encouragement",
+   "ipa": "/ɪnˈkɜːrɪdʒmənt/",
+   "pos": "名",
+   "ja": "励まし",
+   "ex": "A little encouragement helped her present to the executives.",
+   "exja": "少しの励ましで彼女は経営層に発表できた。",
+   "col": [
+    "words of encouragement",
+    "offer encouragement"
+   ],
+   "tag": "co"
   }
  ]
 }
