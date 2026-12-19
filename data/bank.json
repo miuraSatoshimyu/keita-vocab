@@ -5062,6 +5062,356 @@
     "offer encouragement"
    ],
    "tag": "co"
+  },
+  {
+   "id": "remit",
+   "w": "remit",
+   "ipa": "/rɪˈmɪt/",
+   "pos": "動",
+   "ja": "送金する",
+   "ex": "Please remit payment for the robot arm within thirty days.",
+   "exja": "ロボットアームの代金を30日以内に送金してください。",
+   "col": [
+    "remit payment",
+    "remit the balance"
+   ],
+   "tag": "tc"
+  },
+  {
+   "id": "procure",
+   "w": "procure",
+   "ipa": "/prəˈkjʊr/",
+   "pos": "動",
+   "ja": "調達する・入手する",
+   "ex": "We procured spare sensors before the year-end shutdown.",
+   "exja": "年末の操業停止前に予備のセンサーを調達した。",
+   "col": [
+    "procure equipment",
+    "procure spare parts"
+   ],
+   "tag": "tc"
+  },
+  {
+   "id": "proficiency",
+   "w": "proficiency",
+   "ipa": "/prəˈfɪʃnsi/",
+   "pos": "名",
+   "ja": "習熟度・技能",
+   "ex": "Operators must show proficiency before running the cobot alone.",
+   "exja": "作業者は協働ロボットを一人で動かす前に習熟度を示す必要がある。",
+   "col": [
+    "technical proficiency",
+    "demonstrate proficiency"
+   ],
+   "tag": "tc"
+  },
+  {
+   "id": "tenure",
+   "w": "tenure",
+   "ipa": "/ˈtenjər/",
+   "pos": "名",
+   "ja": "在職期間・任期",
+   "ex": "During her tenure, the plant built its first in-house robot cell.",
+   "exja": "彼女の在任中に、工場は初の内製ロボットセルを作った。",
+   "col": [
+    "during her tenure",
+    "long tenure"
+   ],
+   "tag": "tc"
+  },
+  {
+   "id": "feasible",
+   "w": "feasible",
+   "ipa": "/ˈfiːzəbl/",
+   "pos": "形",
+   "ja": "実現可能な",
+   "ex": "Is it feasible to automate this station by June?",
+   "exja": "この工程を6月までに自動化することは可能ですか。",
+   "col": [
+    "feasible plan",
+    "technically feasible"
+   ],
+   "tag": "tc"
+  },
+  {
+   "id": "overdue",
+   "w": "overdue",
+   "ipa": "/ˌoʊvərˈduː/",
+   "pos": "形",
+   "ja": "期限を過ぎた",
+   "ex": "The safety inspection for the press line is two weeks overdue.",
+   "exja": "プレスラインの安全点検は期限を2週間過ぎている。",
+   "col": [
+    "overdue payment",
+    "long overdue"
+   ],
+   "tag": "tc"
+  },
+  {
+   "id": "depreciation",
+   "w": "depreciation",
+   "ipa": "/dɪˌpriːʃiˈeɪʃn/",
+   "pos": "名",
+   "ja": "減価償却",
+   "ex": "The CFO asked how depreciation affects our robot investment.",
+   "exja": "CFOは減価償却がロボット投資にどう影響するかを尋ねた。",
+   "col": [
+    "depreciation cost",
+    "annual depreciation"
+   ],
+   "tag": "tc"
+  },
+  {
+   "id": "exempt",
+   "w": "exempt",
+   "ipa": "/ɪɡˈzempt/",
+   "pos": "形",
+   "ja": "免除された",
+   "ex": "Small tools are exempt from the capital approval process.",
+   "exja": "小型の工具は設備投資の承認手続きを免除されている。",
+   "col": [
+    "exempt from tax",
+    "exempt from approval"
+   ],
+   "tag": "tc"
+  },
+  {
+   "id": "alignment",
+   "w": "alignment",
+   "ipa": "/əˈlaɪnmənt/",
+   "pos": "名",
+   "ja": "認識の一致・整合",
+   "ex": "We need alignment with production before we present to executives.",
+   "exja": "経営層に説明する前に、製造部門との認識合わせが必要だ。",
+   "col": [
+    "gain alignment",
+    "strategic alignment"
+   ],
+   "tag": "mg"
+  },
+  {
+   "id": "business-case",
+   "w": "business case",
+   "ipa": "/ˈbɪznəs ˌkeɪs/",
+   "pos": "名",
+   "ja": "投資の根拠・事業計画の説明",
+   "ex": "I built a business case for developing grippers in-house.",
+   "exja": "グリッパーを内製する投資根拠をまとめた。",
+   "col": [
+    "build a business case",
+    "strong business case"
+   ],
+   "tag": "mg"
+  },
+  {
+   "id": "payback-period",
+   "w": "payback period",
+   "ipa": "/ˈpeɪbæk ˌpɪriəd/",
+   "pos": "名",
+   "ja": "投資回収期間",
+   "ex": "The payback period for this robot cell is eighteen months.",
+   "exja": "このロボットセルの投資回収期間は18か月だ。",
+   "col": [
+    "short payback period",
+    "calculate the payback period"
+   ],
+   "tag": "mg"
+  },
+  {
+   "id": "attrition",
+   "w": "attrition",
+   "ipa": "/əˈtrɪʃn/",
+   "pos": "名",
+   "ja": "(自然)離職・人員減",
+   "ex": "Attrition on the night shift pushed us to automate packing.",
+   "exja": "夜勤の離職が、梱包の自動化を進めるきっかけになった。",
+   "col": [
+    "attrition rate",
+    "reduce attrition"
+   ],
+   "tag": "mg"
+  },
+  {
+   "id": "knowledge-transfer",
+   "w": "knowledge transfer",
+   "ipa": "/ˈnɑːlɪdʒ ˌtrænsfɜːr/",
+   "pos": "名",
+   "ja": "技術伝承・知識の引き継ぎ",
+   "ex": "Knowledge transfer from the vendor is key to in-house development.",
+   "exja": "ベンダーからの知識の引き継ぎが内製化の鍵だ。",
+   "col": [
+    "knowledge transfer plan",
+    "ensure knowledge transfer"
+   ],
+   "tag": "mg"
+  },
+  {
+   "id": "commissioning",
+   "w": "commissioning",
+   "ipa": "/kəˈmɪʃənɪŋ/",
+   "pos": "名",
+   "ja": "(設備の)立ち上げ・試運転",
+   "ex": "Simulation cut our commissioning time from two weeks to three days.",
+   "exja": "シミュレーションで立ち上げ期間が2週間から3日に縮んだ。",
+   "col": [
+    "virtual commissioning",
+    "commissioning phase"
+   ],
+   "tag": "dx"
+  },
+  {
+   "id": "work-in-process",
+   "w": "work in process",
+   "ipa": "/ˌwɜːrk ɪn ˈprɑːses/",
+   "pos": "名",
+   "ja": "仕掛品",
+   "ex": "Work in process piles up in front of the welding robot.",
+   "exja": "溶接ロボットの前に仕掛品がたまっている。",
+   "col": [
+    "reduce work in process",
+    "work in process inventory"
+   ],
+   "tag": "dx"
+  },
+  {
+   "id": "setup-time",
+   "w": "setup time",
+   "ipa": "/ˈsetʌp ˌtaɪm/",
+   "pos": "名",
+   "ja": "段取り時間",
+   "ex": "Our new fixture cut setup time by half.",
+   "exja": "新しい治具で段取り時間が半分になった。",
+   "col": [
+    "reduce setup time",
+    "setup time reduction"
+   ],
+   "tag": "dx"
+  },
+  {
+   "id": "first-pass-yield",
+   "w": "first-pass yield",
+   "ipa": "/ˌfɜːrst pæs ˈjiːld/",
+   "pos": "名",
+   "ja": "直行率",
+   "ex": "First-pass yield rose after we added inline inspection.",
+   "exja": "インライン検査を追加したら直行率が上がった。",
+   "col": [
+    "improve first-pass yield",
+    "first-pass yield rate"
+   ],
+   "tag": "dx"
+  },
+  {
+   "id": "degrees-of-freedom",
+   "w": "degrees of freedom",
+   "ipa": "/dɪˌɡriːz əv ˈfriːdəm/",
+   "pos": "名",
+   "ja": "自由度",
+   "ex": "This arm has six degrees of freedom, enough for our assembly.",
+   "exja": "このアームは6自由度で、当社の組立には十分だ。",
+   "col": [
+    "six degrees of freedom",
+    "extra degrees of freedom"
+   ],
+   "tag": "rb"
+  },
+  {
+   "id": "machine-tending",
+   "w": "machine tending",
+   "ipa": "/məˈʃiːn ˌtendɪŋ/",
+   "pos": "名",
+   "ja": "加工機への着脱作業",
+   "ex": "We started with machine tending because the motion is simple.",
+   "exja": "動作が単純なので、加工機への着脱作業から始めた。",
+   "col": [
+    "robotic machine tending",
+    "automate machine tending"
+   ],
+   "tag": "rb"
+  },
+  {
+   "id": "light-curtain",
+   "w": "light curtain",
+   "ipa": "/ˈlaɪt ˌkɜːrtn/",
+   "pos": "名",
+   "ja": "ライトカーテン(光線式安全装置)",
+   "ex": "The robot stops when someone crosses the light curtain.",
+   "exja": "誰かがライトカーテンを横切るとロボットは停止する。",
+   "col": [
+    "safety light curtain",
+    "install a light curtain"
+   ],
+   "tag": "rb"
+  },
+  {
+   "id": "synthetic-data",
+   "w": "synthetic data",
+   "ipa": "/sɪnˌθetɪk ˈdeɪtə/",
+   "pos": "名",
+   "ja": "合成データ",
+   "ex": "We used synthetic data because real defects are rare.",
+   "exja": "本物の不良は少ないので合成データを使った。",
+   "col": [
+    "generate synthetic data",
+    "synthetic data set"
+   ],
+   "tag": "ai"
+  },
+  {
+   "id": "data-pipeline",
+   "w": "data pipeline",
+   "ipa": "/ˈdeɪtə ˌpaɪplaɪn/",
+   "pos": "名",
+   "ja": "データパイプライン",
+   "ex": "The data pipeline sends torque readings to the cloud every minute.",
+   "exja": "データパイプラインはトルクの値を毎分クラウドへ送る。",
+   "col": [
+    "build a data pipeline",
+    "automated data pipeline"
+   ],
+   "tag": "ai"
+  },
+  {
+   "id": "precision-recall",
+   "w": "precision-recall",
+   "ipa": "/prɪˌsɪʒn rɪˈkɔːl/",
+   "pos": "名",
+   "ja": "適合率と再現率",
+   "ex": "The precision-recall curve helped us choose an inspection threshold.",
+   "exja": "適合率と再現率の曲線が検査のしきい値選びに役立った。",
+   "col": [
+    "precision-recall curve",
+    "precision-recall trade-off"
+   ],
+   "tag": "ai"
+  },
+  {
+   "id": "growth-mindset",
+   "w": "growth mindset",
+   "ipa": "/ˈɡroʊθ ˌmaɪndset/",
+   "pos": "名",
+   "ja": "成長マインドセット",
+   "ex": "A growth mindset turns a failed robot trial into learning.",
+   "exja": "成長マインドセットがあれば、ロボットの試行失敗も学びになる。",
+   "col": [
+    "develop a growth mindset",
+    "growth mindset culture"
+   ],
+   "tag": "co"
+  },
+  {
+   "id": "self-reflection",
+   "w": "self-reflection",
+   "ipa": "/ˌself rɪˈflekʃn/",
+   "pos": "名",
+   "ja": "内省・自己の振り返り",
+   "ex": "I start each 1on1 with two minutes of self-reflection.",
+   "exja": "私は毎回の1on1を2分間の内省から始める。",
+   "col": [
+    "time for self-reflection",
+    "encourage self-reflection"
+   ],
+   "tag": "co"
   }
  ]
 }

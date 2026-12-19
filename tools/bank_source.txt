@@ -361,3 +361,28 @@ latency|/ˈleɪtənsi/|名|遅延・応答時間|Inference latency must stay und
 imbalanced|/ɪmˈbælənst/|形|偏った・不均衡な|Our defect data is imbalanced: only one percent are real defects.|不良データは偏っていて、本物の不良は1%しかない。|imbalanced data;highly imbalanced|ai
 intrinsic|/ɪnˈtrɪnzɪk/|形|内発的な・本質的な|In our 1on1, I asked what gives him intrinsic motivation.|1on1で、彼の内発的な動機は何かを尋ねた。|intrinsic motivation;intrinsic value|co
 encouragement|/ɪnˈkɜːrɪdʒmənt/|名|励まし|A little encouragement helped her present to the executives.|少しの励ましで彼女は経営層に発表できた。|words of encouragement;offer encouragement|co
+remit|/rɪˈmɪt/|動|送金する|Please remit payment for the robot arm within thirty days.|ロボットアームの代金を30日以内に送金してください。|remit payment;remit the balance|tc
+procure|/prəˈkjʊr/|動|調達する・入手する|We procured spare sensors before the year-end shutdown.|年末の操業停止前に予備のセンサーを調達した。|procure equipment;procure spare parts|tc
+proficiency|/prəˈfɪʃnsi/|名|習熟度・技能|Operators must show proficiency before running the cobot alone.|作業者は協働ロボットを一人で動かす前に習熟度を示す必要がある。|technical proficiency;demonstrate proficiency|tc
+tenure|/ˈtenjər/|名|在職期間・任期|During her tenure, the plant built its first in-house robot cell.|彼女の在任中に、工場は初の内製ロボットセルを作った。|during her tenure;long tenure|tc
+feasible|/ˈfiːzəbl/|形|実現可能な|Is it feasible to automate this station by June?|この工程を6月までに自動化することは可能ですか。|feasible plan;technically feasible|tc
+overdue|/ˌoʊvərˈduː/|形|期限を過ぎた|The safety inspection for the press line is two weeks overdue.|プレスラインの安全点検は期限を2週間過ぎている。|overdue payment;long overdue|tc
+depreciation|/dɪˌpriːʃiˈeɪʃn/|名|減価償却|The CFO asked how depreciation affects our robot investment.|CFOは減価償却がロボット投資にどう影響するかを尋ねた。|depreciation cost;annual depreciation|tc
+exempt|/ɪɡˈzempt/|形|免除された|Small tools are exempt from the capital approval process.|小型の工具は設備投資の承認手続きを免除されている。|exempt from tax;exempt from approval|tc
+alignment|/əˈlaɪnmənt/|名|認識の一致・整合|We need alignment with production before we present to executives.|経営層に説明する前に、製造部門との認識合わせが必要だ。|gain alignment;strategic alignment|mg
+business case|/ˈbɪznəs ˌkeɪs/|名|投資の根拠・事業計画の説明|I built a business case for developing grippers in-house.|グリッパーを内製する投資根拠をまとめた。|build a business case;strong business case|mg
+payback period|/ˈpeɪbæk ˌpɪriəd/|名|投資回収期間|The payback period for this robot cell is eighteen months.|このロボットセルの投資回収期間は18か月だ。|short payback period;calculate the payback period|mg
+attrition|/əˈtrɪʃn/|名|(自然)離職・人員減|Attrition on the night shift pushed us to automate packing.|夜勤の離職が、梱包の自動化を進めるきっかけになった。|attrition rate;reduce attrition|mg
+knowledge transfer|/ˈnɑːlɪdʒ ˌtrænsfɜːr/|名|技術伝承・知識の引き継ぎ|Knowledge transfer from the vendor is key to in-house development.|ベンダーからの知識の引き継ぎが内製化の鍵だ。|knowledge transfer plan;ensure knowledge transfer|mg
+commissioning|/kəˈmɪʃənɪŋ/|名|(設備の)立ち上げ・試運転|Simulation cut our commissioning time from two weeks to three days.|シミュレーションで立ち上げ期間が2週間から3日に縮んだ。|virtual commissioning;commissioning phase|dx
+work in process|/ˌwɜːrk ɪn ˈprɑːses/|名|仕掛品|Work in process piles up in front of the welding robot.|溶接ロボットの前に仕掛品がたまっている。|reduce work in process;work in process inventory|dx
+setup time|/ˈsetʌp ˌtaɪm/|名|段取り時間|Our new fixture cut setup time by half.|新しい治具で段取り時間が半分になった。|reduce setup time;setup time reduction|dx
+first-pass yield|/ˌfɜːrst pæs ˈjiːld/|名|直行率|First-pass yield rose after we added inline inspection.|インライン検査を追加したら直行率が上がった。|improve first-pass yield;first-pass yield rate|dx
+degrees of freedom|/dɪˌɡriːz əv ˈfriːdəm/|名|自由度|This arm has six degrees of freedom, enough for our assembly.|このアームは6自由度で、当社の組立には十分だ。|six degrees of freedom;extra degrees of freedom|rb
+machine tending|/məˈʃiːn ˌtendɪŋ/|名|加工機への着脱作業|We started with machine tending because the motion is simple.|動作が単純なので、加工機への着脱作業から始めた。|robotic machine tending;automate machine tending|rb
+light curtain|/ˈlaɪt ˌkɜːrtn/|名|ライトカーテン(光線式安全装置)|The robot stops when someone crosses the light curtain.|誰かがライトカーテンを横切るとロボットは停止する。|safety light curtain;install a light curtain|rb
+synthetic data|/sɪnˌθetɪk ˈdeɪtə/|名|合成データ|We used synthetic data because real defects are rare.|本物の不良は少ないので合成データを使った。|generate synthetic data;synthetic data set|ai
+data pipeline|/ˈdeɪtə ˌpaɪplaɪn/|名|データパイプライン|The data pipeline sends torque readings to the cloud every minute.|データパイプラインはトルクの値を毎分クラウドへ送る。|build a data pipeline;automated data pipeline|ai
+precision-recall|/prɪˌsɪʒn rɪˈkɔːl/|名|適合率と再現率|The precision-recall curve helped us choose an inspection threshold.|適合率と再現率の曲線が検査のしきい値選びに役立った。|precision-recall curve;precision-recall trade-off|ai
+growth mindset|/ˈɡroʊθ ˌmaɪndset/|名|成長マインドセット|A growth mindset turns a failed robot trial into learning.|成長マインドセットがあれば、ロボットの試行失敗も学びになる。|develop a growth mindset;growth mindset culture|co
+self-reflection|/ˌself rɪˈflekʃn/|名|内省・自己の振り返り|I start each 1on1 with two minutes of self-reflection.|私は毎回の1on1を2分間の内省から始める。|time for self-reflection;encourage self-reflection|co
