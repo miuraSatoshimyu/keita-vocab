@@ -5412,6 +5412,356 @@
     "encourage self-reflection"
    ],
    "tag": "co"
+  },
+  {
+   "id": "remittance",
+   "w": "remittance",
+   "ipa": "/rɪˈmɪtns/",
+   "pos": "名",
+   "ja": "送金・送金額",
+   "ex": "The supplier confirmed our remittance for the gripper order.",
+   "exja": "仕入れ先がグリッパー注文の送金を確認した。",
+   "col": [
+    "send a remittance",
+    "remittance advice"
+   ],
+   "tag": "tc"
+  },
+  {
+   "id": "deduct",
+   "w": "deduct",
+   "ipa": "/dɪˈdʌkt/",
+   "pos": "動",
+   "ja": "差し引く・控除する",
+   "ex": "They deducted the late delivery penalty from the invoice.",
+   "exja": "納期遅れのペナルティを請求額から差し引いた。",
+   "col": [
+    "deduct from",
+    "deduct a fee"
+   ],
+   "tag": "tc"
+  },
+  {
+   "id": "pertinent",
+   "w": "pertinent",
+   "ipa": "/ˈpɝːtnənt/",
+   "pos": "形",
+   "ja": "関連のある・適切な",
+   "ex": "Please bring all pertinent data to the steering meeting.",
+   "exja": "運営会議には関連データをすべて持ってきてください。",
+   "col": [
+    "pertinent information",
+    "pertinent to"
+   ],
+   "tag": "tc"
+  },
+  {
+   "id": "warehouse",
+   "w": "warehouse",
+   "ipa": "/ˈwerhaʊs/",
+   "pos": "名",
+   "ja": "倉庫",
+   "ex": "The new cobot will move parts from the warehouse to line two.",
+   "exja": "新しい協働ロボットが倉庫から2号ラインへ部品を運ぶ。",
+   "col": [
+    "warehouse staff",
+    "warehouse space"
+   ],
+   "tag": "tc"
+  },
+  {
+   "id": "reiterate",
+   "w": "reiterate",
+   "ipa": "/riˈɪtəreɪt/",
+   "pos": "動",
+   "ja": "繰り返し述べる・念を押す",
+   "ex": "Let me reiterate that safety comes before cycle time.",
+   "exja": "安全はサイクルタイムより優先だと改めて言わせてください。",
+   "col": [
+    "reiterate a point",
+    "reiterate the importance"
+   ],
+   "tag": "tc"
+  },
+  {
+   "id": "voucher",
+   "w": "voucher",
+   "ipa": "/ˈvaʊtʃər/",
+   "pos": "名",
+   "ja": "引換券・証票",
+   "ex": "Each trainee received a voucher for the online robotics course.",
+   "exja": "研修生全員にオンラインのロボット講座の受講券が配られた。",
+   "col": [
+    "gift voucher",
+    "travel voucher"
+   ],
+   "tag": "tc"
+  },
+  {
+   "id": "tariff",
+   "w": "tariff",
+   "ipa": "/ˈterɪf/",
+   "pos": "名",
+   "ja": "関税・料金表",
+   "ex": "New tariffs raised the cost of imported servo motors.",
+   "exja": "新しい関税で輸入サーボモーターのコストが上がった。",
+   "col": [
+    "import tariff",
+    "impose a tariff"
+   ],
+   "tag": "tc"
+  },
+  {
+   "id": "irrevocable",
+   "w": "irrevocable",
+   "ipa": "/ɪˈrevəkəbl/",
+   "pos": "形",
+   "ja": "取り消し不能な",
+   "ex": "The purchase order becomes irrevocable after the deposit is paid.",
+   "exja": "手付金の支払い後、発注は取り消せなくなる。",
+   "col": [
+    "irrevocable decision",
+    "irrevocable commitment"
+   ],
+   "tag": "tc"
+  },
+  {
+   "id": "workstream",
+   "w": "workstream",
+   "ipa": "/ˈwɝːkstriːm/",
+   "pos": "名",
+   "ja": "作業の流れ・業務領域",
+   "ex": "I split the in-house project into three workstreams.",
+   "exja": "内製化プロジェクトを3つの業務領域に分けた。",
+   "col": [
+    "lead a workstream",
+    "parallel workstreams"
+   ],
+   "tag": "mg"
+  },
+  {
+   "id": "decision-rights",
+   "w": "decision rights",
+   "ipa": "/dɪˈsɪʒn raɪts/",
+   "pos": "名",
+   "ja": "決定権",
+   "ex": "Clear decision rights helped the team move without waiting for me.",
+   "exja": "決定権を明確にしたので、チームは私を待たずに動けた。",
+   "col": [
+    "clarify decision rights",
+    "delegate decision rights"
+   ],
+   "tag": "mg"
+  },
+  {
+   "id": "stewardship",
+   "w": "stewardship",
+   "ipa": "/ˈstuːərdʃɪp/",
+   "pos": "名",
+   "ja": "管理責任・託された資源の管理",
+   "ex": "Budget stewardship matters when we present to the executives.",
+   "exja": "経営層に説明するときは予算の管理責任が大事だ。",
+   "col": [
+    "responsible stewardship",
+    "data stewardship"
+   ],
+   "tag": "mg"
+  },
+  {
+   "id": "town-hall",
+   "w": "town hall",
+   "ipa": "/ˌtaʊn ˈhɔːl/",
+   "pos": "名",
+   "ja": "全体集会・タウンホール",
+   "ex": "I'll share the robotics roadmap at Friday's town hall.",
+   "exja": "金曜の全体集会でロボティクスのロードマップを共有する。",
+   "col": [
+    "town hall meeting",
+    "hold a town hall"
+   ],
+   "tag": "mg"
+  },
+  {
+   "id": "skip-level",
+   "w": "skip-level",
+   "ipa": "/ˈskɪp ˌlevl/",
+   "pos": "形",
+   "ja": "一段飛ばしの(上司の上司との)",
+   "ex": "My skip-level meeting with the plant manager is next Tuesday.",
+   "exja": "工場長との一段飛ばしの面談は来週火曜だ。",
+   "col": [
+    "skip-level meeting",
+    "skip-level one-on-one"
+   ],
+   "tag": "mg"
+  },
+  {
+   "id": "smart-factory",
+   "w": "smart factory",
+   "ipa": "/ˌsmɑːrt ˈfæktəri/",
+   "pos": "名",
+   "ja": "スマート工場",
+   "ex": "Our smart factory plan starts with connecting every press machine.",
+   "exja": "スマート工場計画は全プレス機の接続から始まる。",
+   "col": [
+    "build a smart factory",
+    "smart factory initiative"
+   ],
+   "tag": "dx"
+  },
+  {
+   "id": "line-stoppage",
+   "w": "line stoppage",
+   "ipa": "/ˈlaɪn ˌstɑːpɪdʒ/",
+   "pos": "名",
+   "ja": "ライン停止",
+   "ex": "One sensor fault caused a two-hour line stoppage.",
+   "exja": "センサー1つの故障で2時間のライン停止が起きた。",
+   "col": [
+    "prevent line stoppages",
+    "unplanned line stoppage"
+   ],
+   "tag": "dx"
+  },
+  {
+   "id": "proof-of-concept",
+   "w": "proof of concept",
+   "ipa": "/ˌpruːf əv ˈkɑːnsept/",
+   "pos": "名",
+   "ja": "概念実証(PoC)",
+   "ex": "The proof of concept showed a thirty percent time saving.",
+   "exja": "概念実証で30%の時間短縮が示された。",
+   "col": [
+    "run a proof of concept",
+    "proof of concept stage"
+   ],
+   "tag": "dx"
+  },
+  {
+   "id": "standard-work",
+   "w": "standard work",
+   "ipa": "/ˌstændərd ˈwɝːk/",
+   "pos": "名",
+   "ja": "標準作業",
+   "ex": "We updated the standard work after adding the cobot.",
+   "exja": "協働ロボット導入後に標準作業を更新した。",
+   "col": [
+    "define standard work",
+    "follow standard work"
+   ],
+   "tag": "dx"
+  },
+  {
+   "id": "end-of-arm-tooling",
+   "w": "end-of-arm tooling",
+   "ipa": "/ˌend əv ˈɑːrm ˈtuːlɪŋ/",
+   "pos": "名",
+   "ja": "ロボット先端ツール(EOAT)",
+   "ex": "We designed the end-of-arm tooling in-house to cut cost.",
+   "exja": "コスト削減のためロボット先端ツールを内製設計した。",
+   "col": [
+    "design end-of-arm tooling",
+    "custom end-of-arm tooling"
+   ],
+   "tag": "rb"
+  },
+  {
+   "id": "interlock",
+   "w": "interlock",
+   "ipa": "/ˈɪntərlɑːk/",
+   "pos": "名",
+   "ja": "インターロック・安全連動装置",
+   "ex": "The door interlock stops the robot when someone enters the cell.",
+   "exja": "人がセルに入るとドアのインターロックがロボットを止める。",
+   "col": [
+    "safety interlock",
+    "bypass an interlock"
+   ],
+   "tag": "rb"
+  },
+  {
+   "id": "path-planning",
+   "w": "path planning",
+   "ipa": "/ˈpæθ ˌplænɪŋ/",
+   "pos": "名",
+   "ja": "経路計画",
+   "ex": "Better path planning shortened the cycle by two seconds.",
+   "exja": "経路計画の改善でサイクルが2秒短くなった。",
+   "col": [
+    "motion path planning",
+    "optimize path planning"
+   ],
+   "tag": "rb"
+  },
+  {
+   "id": "classifier",
+   "w": "classifier",
+   "ipa": "/ˈklæsɪfaɪər/",
+   "pos": "名",
+   "ja": "分類器",
+   "ex": "The classifier sorts scratches from dust on the inspection images.",
+   "exja": "分類器が検査画像の傷とほこりを見分ける。",
+   "col": [
+    "train a classifier",
+    "image classifier"
+   ],
+   "tag": "ai"
+  },
+  {
+   "id": "transfer-learning",
+   "w": "transfer learning",
+   "ipa": "/ˈtrænsfɝː ˌlɝːnɪŋ/",
+   "pos": "名",
+   "ja": "転移学習",
+   "ex": "Transfer learning let us build the model with only 200 images.",
+   "exja": "転移学習のおかげで200枚の画像だけでモデルを作れた。",
+   "col": [
+    "apply transfer learning",
+    "use transfer learning"
+   ],
+   "tag": "ai"
+  },
+  {
+   "id": "human-in-the-loop",
+   "w": "human in the loop",
+   "ipa": "/ˌhjuːmən ɪn ðə ˈluːp/",
+   "pos": "名",
+   "ja": "人が判断に関わる仕組み",
+   "ex": "We keep a human in the loop for final quality decisions.",
+   "exja": "最終の品質判定には人が関わる仕組みを残している。",
+   "col": [
+    "keep a human in the loop",
+    "human-in-the-loop review"
+   ],
+   "tag": "ai"
+  },
+  {
+   "id": "powerful-question",
+   "w": "powerful question",
+   "ipa": "/ˌpaʊərfl ˈkwestʃən/",
+   "pos": "名",
+   "ja": "核心を突く問い(コーチング)",
+   "ex": "In our 1on1, one powerful question changed his whole plan.",
+   "exja": "1on1で、核心を突く一つの問いが彼の計画を変えた。",
+   "col": [
+    "ask a powerful question",
+    "use powerful questions"
+   ],
+   "tag": "co"
+  },
+  {
+   "id": "follow-through",
+   "w": "follow-through",
+   "ipa": "/ˈfɑːloʊ θruː/",
+   "pos": "名",
+   "ja": "やり遂げること・最後までの実行",
+   "ex": "Good follow-through after the 1on1 builds trust.",
+   "exja": "1on1の後にきちんとやり遂げることが信頼を生む。",
+   "col": [
+    "lack follow-through",
+    "strong follow-through"
+   ],
+   "tag": "co"
   }
  ]
 }

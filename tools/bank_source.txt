@@ -386,3 +386,28 @@ data pipeline|/ˈdeɪtə ˌpaɪplaɪn/|名|データパイプライン|The data 
 precision-recall|/prɪˌsɪʒn rɪˈkɔːl/|名|適合率と再現率|The precision-recall curve helped us choose an inspection threshold.|適合率と再現率の曲線が検査のしきい値選びに役立った。|precision-recall curve;precision-recall trade-off|ai
 growth mindset|/ˈɡroʊθ ˌmaɪndset/|名|成長マインドセット|A growth mindset turns a failed robot trial into learning.|成長マインドセットがあれば、ロボットの試行失敗も学びになる。|develop a growth mindset;growth mindset culture|co
 self-reflection|/ˌself rɪˈflekʃn/|名|内省・自己の振り返り|I start each 1on1 with two minutes of self-reflection.|私は毎回の1on1を2分間の内省から始める。|time for self-reflection;encourage self-reflection|co
+remittance|/rɪˈmɪtns/|名|送金・送金額|The supplier confirmed our remittance for the gripper order.|仕入れ先がグリッパー注文の送金を確認した。|send a remittance;remittance advice|tc
+deduct|/dɪˈdʌkt/|動|差し引く・控除する|They deducted the late delivery penalty from the invoice.|納期遅れのペナルティを請求額から差し引いた。|deduct from;deduct a fee|tc
+pertinent|/ˈpɝːtnənt/|形|関連のある・適切な|Please bring all pertinent data to the steering meeting.|運営会議には関連データをすべて持ってきてください。|pertinent information;pertinent to|tc
+warehouse|/ˈwerhaʊs/|名|倉庫|The new cobot will move parts from the warehouse to line two.|新しい協働ロボットが倉庫から2号ラインへ部品を運ぶ。|warehouse staff;warehouse space|tc
+reiterate|/riˈɪtəreɪt/|動|繰り返し述べる・念を押す|Let me reiterate that safety comes before cycle time.|安全はサイクルタイムより優先だと改めて言わせてください。|reiterate a point;reiterate the importance|tc
+voucher|/ˈvaʊtʃər/|名|引換券・証票|Each trainee received a voucher for the online robotics course.|研修生全員にオンラインのロボット講座の受講券が配られた。|gift voucher;travel voucher|tc
+tariff|/ˈterɪf/|名|関税・料金表|New tariffs raised the cost of imported servo motors.|新しい関税で輸入サーボモーターのコストが上がった。|import tariff;impose a tariff|tc
+irrevocable|/ɪˈrevəkəbl/|形|取り消し不能な|The purchase order becomes irrevocable after the deposit is paid.|手付金の支払い後、発注は取り消せなくなる。|irrevocable decision;irrevocable commitment|tc
+workstream|/ˈwɝːkstriːm/|名|作業の流れ・業務領域|I split the in-house project into three workstreams.|内製化プロジェクトを3つの業務領域に分けた。|lead a workstream;parallel workstreams|mg
+decision rights|/dɪˈsɪʒn raɪts/|名|決定権|Clear decision rights helped the team move without waiting for me.|決定権を明確にしたので、チームは私を待たずに動けた。|clarify decision rights;delegate decision rights|mg
+stewardship|/ˈstuːərdʃɪp/|名|管理責任・託された資源の管理|Budget stewardship matters when we present to the executives.|経営層に説明するときは予算の管理責任が大事だ。|responsible stewardship;data stewardship|mg
+town hall|/ˌtaʊn ˈhɔːl/|名|全体集会・タウンホール|I'll share the robotics roadmap at Friday's town hall.|金曜の全体集会でロボティクスのロードマップを共有する。|town hall meeting;hold a town hall|mg
+skip-level|/ˈskɪp ˌlevl/|形|一段飛ばしの(上司の上司との)|My skip-level meeting with the plant manager is next Tuesday.|工場長との一段飛ばしの面談は来週火曜だ。|skip-level meeting;skip-level one-on-one|mg
+smart factory|/ˌsmɑːrt ˈfæktəri/|名|スマート工場|Our smart factory plan starts with connecting every press machine.|スマート工場計画は全プレス機の接続から始まる。|build a smart factory;smart factory initiative|dx
+line stoppage|/ˈlaɪn ˌstɑːpɪdʒ/|名|ライン停止|One sensor fault caused a two-hour line stoppage.|センサー1つの故障で2時間のライン停止が起きた。|prevent line stoppages;unplanned line stoppage|dx
+proof of concept|/ˌpruːf əv ˈkɑːnsept/|名|概念実証(PoC)|The proof of concept showed a thirty percent time saving.|概念実証で30%の時間短縮が示された。|run a proof of concept;proof of concept stage|dx
+standard work|/ˌstændərd ˈwɝːk/|名|標準作業|We updated the standard work after adding the cobot.|協働ロボット導入後に標準作業を更新した。|define standard work;follow standard work|dx
+end-of-arm tooling|/ˌend əv ˈɑːrm ˈtuːlɪŋ/|名|ロボット先端ツール(EOAT)|We designed the end-of-arm tooling in-house to cut cost.|コスト削減のためロボット先端ツールを内製設計した。|design end-of-arm tooling;custom end-of-arm tooling|rb
+interlock|/ˈɪntərlɑːk/|名|インターロック・安全連動装置|The door interlock stops the robot when someone enters the cell.|人がセルに入るとドアのインターロックがロボットを止める。|safety interlock;bypass an interlock|rb
+path planning|/ˈpæθ ˌplænɪŋ/|名|経路計画|Better path planning shortened the cycle by two seconds.|経路計画の改善でサイクルが2秒短くなった。|motion path planning;optimize path planning|rb
+classifier|/ˈklæsɪfaɪər/|名|分類器|The classifier sorts scratches from dust on the inspection images.|分類器が検査画像の傷とほこりを見分ける。|train a classifier;image classifier|ai
+transfer learning|/ˈtrænsfɝː ˌlɝːnɪŋ/|名|転移学習|Transfer learning let us build the model with only 200 images.|転移学習のおかげで200枚の画像だけでモデルを作れた。|apply transfer learning;use transfer learning|ai
+human in the loop|/ˌhjuːmən ɪn ðə ˈluːp/|名|人が判断に関わる仕組み|We keep a human in the loop for final quality decisions.|最終の品質判定には人が関わる仕組みを残している。|keep a human in the loop;human-in-the-loop review|ai
+powerful question|/ˌpaʊərfl ˈkwestʃən/|名|核心を突く問い(コーチング)|In our 1on1, one powerful question changed his whole plan.|1on1で、核心を突く一つの問いが彼の計画を変えた。|ask a powerful question;use powerful questions|co
+follow-through|/ˈfɑːloʊ θruː/|名|やり遂げること・最後までの実行|Good follow-through after the 1on1 builds trust.|1on1の後にきちんとやり遂げることが信頼を生む。|lack follow-through;strong follow-through|co
